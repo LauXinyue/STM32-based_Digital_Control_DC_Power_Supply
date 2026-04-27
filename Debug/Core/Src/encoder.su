@@ -1,0 +1,8 @@
+../Core/Src/encoder.c:49:6:Encoder_Init	16	static
+../Core/Src/encoder.c:71:13:Encoder_ProcessImproved	56	static
+../Core/Src/encoder.c:169:6:Encoder_ProcessVoltage	16	static
+../Core/Src/encoder.c:177:6:Encoder_ProcessCurrent	16	static
+../Core/Src/encoder.c:185:7:Encoder_GetVoltageStep	4	static
+../Core/Src/encoder.c:193:7:Encoder_GetCurrentStep	4	static
+../Core/Src/encoder.c:201:6:Encoder_ResetState	8	static
+../Core/Src/encoder.c:223:6:Encoder_SetCount	16	static

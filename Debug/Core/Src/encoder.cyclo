@@ -1,0 +1,8 @@
+../Core/Src/encoder.c:49:6:Encoder_Init	3
+../Core/Src/encoder.c:71:13:Encoder_ProcessImproved	15
+../Core/Src/encoder.c:169:6:Encoder_ProcessVoltage	1
+../Core/Src/encoder.c:177:6:Encoder_ProcessCurrent	1
+../Core/Src/encoder.c:185:7:Encoder_GetVoltageStep	1
+../Core/Src/encoder.c:193:7:Encoder_GetCurrentStep	1
+../Core/Src/encoder.c:201:6:Encoder_ResetState	3
+../Core/Src/encoder.c:223:6:Encoder_SetCount	7
